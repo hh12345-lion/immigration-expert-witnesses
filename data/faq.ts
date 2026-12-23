@@ -19,12 +19,14 @@ export const siteFaqs: FAQ[] = [
   {
     question: "How does Practice Direction 2024 affect expert reports?",
     answer:
-      "The Immigration Tribunal Practice Direction 2024 sets mandatory requirements including a default 20-page report limit, report structure standards, independence requirements, and exchange deadlines. Longer reports require tribunal permission.",
+      // Replaced 23 Dec 2026: "The Immigration Tribunal Practice Direction 2024 sets mandatory requirements including a default 20-page report limit, report structure standards, independence requirements, and exchange deadlines. Longer reports require tribunal permission.",
+      "The Immigration Tribunal Practice Direction 2024 sets mandatory requirements including a 20-page report limit, a list of required contents, a statement of duty to the tribunal and a statement of truth. Longer reports require tribunal permission. Deadlines come from the tribunal's directions in each case.",
   },
   {
     question: "What is the Adam Pipe 2025 guidance?",
     answer:
-      "The Adam Pipe expert report guide (October 2025) provides tribunal expectations on report structure, identifying assumptions and limitations, distinguishing expert opinion from assumed facts, and ensuring reports address the specific issues in the appeal.",
+      // Replaced 23 Dec 2026: "The Adam Pipe expert report guide (October 2025) provides tribunal expectations on report structure, identifying assumptions and limitations, distinguishing expert opinion from assumed facts, and ensuring reports address the specific issues in the appeal.",
+      "It is a practical guide, Expert Reports in the Immigration Tribunal, by barrister Adam Pipe of No.8 Chambers. It sets out the Practice Direction's rules on expert evidence alongside the leading cases. It is not issued by the tribunal and adds no rules of its own.",
   },
   {
     question: "Expert witness vs immigration expert report: what's the difference?",

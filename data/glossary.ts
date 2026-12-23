@@ -29,7 +29,8 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "Adam Pipe Guidance (2025)",
     definition:
-      "The Adam Pipe expert report guide (October 2025) provides tribunal expectations on report structure, assumptions, limitations, distinguishing opinion from assumed facts, and source dating.",
+      // Replaced 23 Dec 2026: "The Adam Pipe expert report guide (October 2025) provides tribunal expectations on report structure, assumptions, limitations, distinguishing opinion from assumed facts, and source dating.",
+      "A practical guide, Expert Reports in the Immigration Tribunal, by barrister Adam Pipe of No.8 Chambers. It sets out the Practice Direction's rules on expert evidence alongside the leading cases. It is not issued by the tribunal and adds no rules of its own.",
     link: "/expert-witness-framework",
   },
   {
@@ -205,19 +206,22 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     term: "Assumed Facts",
     definition:
-      "Facts assumed by the expert for the purpose of analysis, which must be clearly distinguished from the expert's independent opinion, required by Adam Pipe 2025.",
+      // Replaced 23 Dec 2026: "Facts assumed by the expert for the purpose of analysis, which must be clearly distinguished from the expert's independent opinion, required by Adam Pipe 2025.",
+      "Facts assumed by the expert for the purpose of analysis, which must be clearly distinguished from the expert's independent opinion, as the Ikarian Reefer principles require.",
     link: "/expert-witness-framework",
   },
   {
     term: "Report Exchange Deadline",
     definition:
-      "The tribunal-directed deadline for exchanging expert reports, non-compliance risks refusal of evidence under Practice Direction 2024.",
+      // Replaced 23 Dec 2026: "The tribunal-directed deadline for exchanging expert reports, non-compliance risks refusal of evidence under Practice Direction 2024.",
+      "The deadline for exchanging expert reports, set in the tribunal's directions. Missing it risks the evidence being refused.",
     link: "/tribunal-evidence/expert-report-submission-deadlines",
   },
   {
     term: "Single Joint Expert",
     definition:
-      "One expert instructed jointly by both parties or directed by the tribunal, preferred under Practice Direction 2024 to avoid duplication.",
+      // Replaced 23 Dec 2026: "One expert instructed jointly by both parties or directed by the tribunal, preferred under Practice Direction 2024 to avoid duplication.",
+      "One expert instructed jointly by both parties or directed by the tribunal, which can avoid duplication.",
     link: "/tribunal-evidence/joint-statement-meetings",
   },
   {

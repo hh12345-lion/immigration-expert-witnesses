@@ -10,9 +10,11 @@ export const tribunalEvidence: ContentPage[] = [
     h1: "Instructing an Immigration Expert Witness | Solicitor's Guide",
     content: [
       "Instructing an immigration expert witness requires a clear letter of instruction, complete document bundle, realistic timeline, and, for Legal Aid cases, prior authority from the Legal Aid Agency. The letter should set out the specific issues for expert analysis, identify assumed facts, state the tribunal deadline, and confirm funding arrangements.",
-      "Provide all relevant documents: witness statements, Home Office refusal letter, CPIN, previous determinations, country guidance decisions, and any prior expert evidence. The expert must distinguish between assumed facts and independent analysis, a requirement reinforced by the Adam Pipe October 2025 guidance.",
+      // Replaced 23 Dec 2026: "Provide all relevant documents: witness statements, Home Office refusal letter, CPIN, previous determinations, country guidance decisions, and any prior expert evidence. The expert must distinguish between assumed facts and independent analysis, a requirement reinforced by the Adam Pipe October 2025 guidance.",
+      "Provide all relevant documents: witness statements, Home Office refusal letter, CPIN, previous determinations, country guidance decisions, and any prior expert evidence. The expert must distinguish between assumed facts and independent analysis, as the Ikarian Reefer principles require.",
       "Expert selection should match witness discipline to case issues: country condition for ground-level analysis, persecution for Convention nexus, human rights for Article 3, linguistic identity for nationality disputes. Use the network directory to route to jurisdiction-specific witnesses.",
-      "Instruct as early as possible. Expert reports require research time, and tribunal exchange deadlines under the Practice Direction 2024 are strict. Late instruction risks non-compliance, refusal of late evidence, or reduced weight at hearing.",
+      // Replaced 23 Dec 2026: "Instruct as early as possible. Expert reports require research time, and tribunal exchange deadlines under the Practice Direction 2024 are strict. Late instruction risks non-compliance, refusal of late evidence, or reduced weight at hearing.",
+      "Instruct as early as possible. Expert reports require research time, and the deadlines in the tribunal's directions are strict. Late instruction risks non-compliance, refusal of late evidence, or reduced weight at hearing.",
     ],
     faqs: [
       {
@@ -23,7 +25,8 @@ export const tribunalEvidence: ContentPage[] = [
       {
         question: "How early should I instruct an expert witness?",
         answer:
-          "As early as possible: expert reports require research time, and tribunal exchange deadlines are strict. Late instruction risks non-compliance with Practice Direction 2024 exchange requirements.",
+          // Replaced 23 Dec 2026: "As early as possible: expert reports require research time, and tribunal exchange deadlines are strict. Late instruction risks non-compliance with Practice Direction 2024 exchange requirements.",
+          "As early as possible: expert reports require research time, and tribunal exchange deadlines are strict. Late instruction risks missing the date in the tribunal's directions.",
       },
     ],
     relatedLinks: [
@@ -39,7 +42,8 @@ export const tribunalEvidence: ContentPage[] = [
     metaDescription: "Immigration tribunal expert report exchange deadlines: Practice Direction 2024 requirements, late evidence rules.",
     h1: "Expert Report Submission Deadlines Immigration Tribunal",
     content: [
-      "The Immigration Tribunal Practice Direction 2024 sets mandatory exchange requirements for expert reports in asylum and immigration appeals. Tribunals issue directions specifying deadlines for expert report exchange, witness statements, and bundle submission, non-compliance risks refusal of evidence or adverse costs consequences.",
+      // Replaced 23 Dec 2026: "The Immigration Tribunal Practice Direction 2024 sets mandatory exchange requirements for expert reports in asylum and immigration appeals. Tribunals issue directions specifying deadlines for expert report exchange, witness statements, and bundle submission, non-compliance risks refusal of evidence or adverse costs consequences.",
+      "The tribunal's directions set the deadlines for expert reports, witness statements and bundles in asylum and immigration appeals. The Practice Direction of 1 November 2024 says the tribunal will not overlook breaches. Non-compliance risks refusal of evidence or adverse costs consequences.",
       "Expert reports submitted after the directed deadline may be refused unless the tribunal grants permission for late evidence. Permission requires explanation of the delay and demonstration that the opposing party can fairly respond. Late expert evidence is a common ground for reduced weight at hearing.",
       "The default 20-page report length limit under the Practice Direction affects preparation time. Longer reports require tribunal permission: factor this into instruction timelines. Joint expert reports may be directed to reduce duplication and exchange complexity.",
       "Coordinate expert deadlines with overall appeal preparation. Allow buffer time for expert review of the letter of instruction, research, draft report, and final sign-off before the exchange deadline.",
@@ -129,7 +133,8 @@ export const tribunalEvidence: ContentPage[] = [
     metaDescription: "Joint expert meetings and statements in immigration tribunals, single joint expert direction, areas of agreement and disagreement.",
     h1: "Joint Expert Meetings & Statements Immigration Tribunal",
     content: [
-      "The Immigration Tribunal Practice Direction 2024 expresses preference for single joint experts where appropriate. Where multiple experts are instructed, tribunals may direct joint expert meetings to identify areas of agreement and disagreement, reducing hearing time and focusing cross-examination on genuinely disputed issues.",
+      // Replaced 23 Dec 2026: "The Immigration Tribunal Practice Direction 2024 expresses preference for single joint experts where appropriate. Where multiple experts are instructed, tribunals may direct joint expert meetings to identify areas of agreement and disagreement, reducing hearing time and focusing cross-examination on genuinely disputed issues.",
+      "Single joint experts are a matter for the tribunal's directions in each case. The 2024 Practice Direction does not deal with them. Where multiple experts are instructed, tribunals may direct joint expert meetings to identify areas of agreement and disagreement, reducing hearing time and focusing cross-examination on genuinely disputed issues.",
       "Joint expert meetings should produce a joint statement setting out: agreed facts and methodology, areas of disagreement with reasons, and any matters requiring tribunal determination. The joint statement is exchanged alongside individual expert reports.",
       "Experts attending joint meetings must maintain independence. Agreement in a joint statement does not compromise the expert's duty to the tribunal, it reflects genuine consensus on matters within shared expertise. Disagreement should be clearly articulated with reasoning.",
       "Solicitors should facilitate joint meetings promptly after exchange of expert reports. Delay in joint meetings compresses hearing preparation time and may result in tribunal criticism of both parties.",

@@ -61,9 +61,9 @@ export default function HowToInstructPage() {
         </p>
 
         <h2 className="mt-8 text-xl font-bold text-[#141a16]">5. Meet Exchange Deadlines</h2>
+        {/* Replaced 23 Dec 2026: Instruct early. Expert reports require research time and tribunal exchange deadlines under Practice Direction 2024 are strict. Late evidence risks refusal or reduced weight. */}
         <p className="mt-4 text-[#474843] leading-relaxed">
-          Instruct early. Expert reports require research time and tribunal exchange deadlines under Practice Direction
-          2024 are strict. Late evidence risks refusal or reduced weight.
+          Instruct early. Expert reports require research time, and the deadlines in the tribunal&apos;s directions are strict. Late evidence risks refusal or reduced weight.
         </p>
 
         <div className="mt-10 flex flex-wrap gap-4">

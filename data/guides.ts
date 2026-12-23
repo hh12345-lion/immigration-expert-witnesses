@@ -11,7 +11,8 @@ export const guides: ContentPage[] = [
     content: [
       "CPR Part 35 governs expert evidence in civil proceedings and is applied by analogy in immigration tribunal proceedings. The rules establish the expert's paramount duty to the tribunal, requirements for expert reports, and procedures for joint experts and oral evidence.",
       "The foundational principle from Ikarian Reefer [1993] 2 Lloyd's Rep 68 requires experts to provide independent, objective evidence regardless of who instructs or pays them. Immigration tribunal experts owe the same duty, their overriding obligation is to assist the tribunal, not to advance the instructing party's case.",
-      "CPR Part 35.3 requires experts to state the substance of all material instructions, identify assumptions, distinguish fact from opinion, and state the range of opinion where there is a range. The Immigration Tribunal Practice Direction 2024 and Adam Pipe October 2025 guidance reinforce these requirements for immigration appeals.",
+      // Replaced 23 Dec 2026: "CPR Part 35.3 requires experts to state the substance of all material instructions, identify assumptions, distinguish fact from opinion, and state the range of opinion where there is a range. The Immigration Tribunal Practice Direction 2024 and Adam Pipe October 2025 guidance reinforce these requirements for immigration appeals.",
+      "CPR Part 35.3 requires experts to state the substance of all material instructions, identify assumptions, distinguish fact from opinion, and state the range of opinion where there is a range. Section 9 of the 2024 Practice Direction sets similar requirements for First-tier Tribunal appeals.",
       "Solicitors instructing experts should understand CPR Part 35 obligations to avoid improper influence on report content. Letters of instruction should ask questions, not suggest answers. Experts who cannot support the instructed position must say so clearly.",
     ],
     faqs: [
@@ -160,7 +161,8 @@ export const guides: ContentPage[] = [
     h1: "Expert Witness vs Expert Report: What's the Difference?",
     content: [
       "immigrationexpertwitnesses.com is the network master hub for expert WITNESSES, qualifications, oral evidence, CPR Part 35 duties, tribunal appearance, and the witness directory connecting solicitors to country-specific and thematic expert witness sites.",
-      "immigrationexpertreports.com is the sister hub for expert REPORTS, report standards, report types, CPIN framework, Practice Direction 2024 compliance, and the Adam Pipe October 2025 report structure guide. Reports and witnesses are complementary but distinct roles.",
+      // Replaced 23 Dec 2026: "immigrationexpertreports.com is the sister hub for expert REPORTS, report standards, report types, CPIN framework, Practice Direction 2024 compliance, and the Adam Pipe October 2025 report structure guide. Reports and witnesses are complementary but distinct roles.",
+      "immigrationexpertreports.com is the sister hub for expert REPORTS, report standards, report types, CPIN framework, Practice Direction 2024 compliance, and the Adam Pipe October 2025 guide. Reports and witnesses are complementary but distinct roles.",
       "An expert witness may provide both a written report and oral evidence at tribunal. However, the witness role encompasses tribunal appearance, cross-examination preparedness, joint expert meetings, and ongoing credibility under scrutiny, capabilities beyond report production alone.",
       "Solicitors should use both hubs: instruct witnesses through this site for tribunal appearance and oral evidence capability; consult the reports hub for report standards, structure requirements, and report-type taxonomy when preparing instructions.",
     ],

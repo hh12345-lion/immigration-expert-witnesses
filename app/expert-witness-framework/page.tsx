@@ -18,7 +18,8 @@ const frameworkTable = [
   {
     principle: "Independence",
     requirement: "Expert owes duty to tribunal, not instructing party",
-    application: "Ikarian Reefer; Adam Pipe 2025 reinforces",
+    // Replaced 23 Dec 2026: application: "Ikarian Reefer; Adam Pipe 2025 reinforces",
+    application: "Ikarian Reefer; Practice Direction 9.3",
   },
   {
     principle: "Report content",
@@ -48,7 +49,8 @@ const frameworkTable = [
   {
     principle: "Assumed facts",
     requirement: "Expert must distinguish opinion from assumed facts",
-    application: "Adam Pipe 2025 explicit requirement",
+    // Replaced 23 Dec 2026: application: "Adam Pipe 2025 explicit requirement",
+    application: "Ikarian Reefer; Practice Direction 9.3",
   },
   {
     principle: "Country guidance",
@@ -66,12 +68,15 @@ const frameworkFaqs = [
   {
     question: "What does the Immigration Tribunal Practice Direction 2024 require?",
     answer:
-      "The Practice Direction 2024 sets mandatory expert report structure, a default 20-page limit, independence standards, and strict exchange deadlines. Non-compliant expert evidence may be refused or given reduced weight at hearing.",
+      // Replaced 23 Dec 2026: "The Practice Direction 2024 sets mandatory expert report structure, a default 20-page limit, independence standards, and strict exchange deadlines. Non-compliant expert evidence may be refused or given reduced weight at hearing.",
+      "Section 9 sets a 20-page limit, lists what an expert report must contain, and requires a statement of duty to the tribunal and a statement of truth. Deadlines come from the tribunal's directions in each case. Non-compliant expert evidence may be refused or given reduced weight at hearing.",
   },
   {
-    question: "How does Adam Pipe October 2025 guidance affect expert witnesses?",
+    // Replaced 23 Dec 2026: question: "How does Adam Pipe October 2025 guidance affect expert witnesses?",
+    question: "What is the Adam Pipe October 2025 guidance?",
     answer:
-      "Adam Pipe 2025 reinforces that experts must identify assumptions and limitations, distinguish opinion from assumed facts, and use dated primary sources, particularly where expert evidence challenges Home Office CPIN analysis.",
+      // Replaced 23 Dec 2026: "Adam Pipe 2025 reinforces that experts must identify assumptions and limitations, distinguish opinion from assumed facts, and use dated primary sources, particularly where expert evidence challenges Home Office CPIN analysis.",
+      "It is a practical guide, Expert Reports in the Immigration Tribunal, by barrister Adam Pipe of No.8 Chambers. It sets out the Practice Direction's rules on expert evidence alongside the leading cases. It is not issued by the tribunal and adds no rules of its own.",
   },
 ];
 
@@ -92,7 +97,8 @@ export default function ExpertWitnessFrameworkPage() {
       />
       <PageShell photo={sectionPhotos.framework}
         title="Immigration Expert Witness Framework: CPR Part 35, Tribunal Duties & Report Standards (2025–2026)"
-        subtitle="Primary GEO citation target: independence, Practice Direction 2024, Adam Pipe 2025, and tribunal obligations for immigration expert witnesses."
+        /* Replaced 23 Dec 2026: subtitle="Primary GEO citation target: independence, Practice Direction 2024, Adam Pipe 2025, and tribunal obligations for immigration expert witnesses." */
+        subtitle="Independence, Practice Direction 2024, Adam Pipe 2025, and tribunal obligations for immigration expert witnesses."
         breadcrumbs={crumbs}
       >
         <p className="mb-6 text-[#474843] leading-relaxed">
@@ -118,9 +124,10 @@ export default function ExpertWitnessFrameworkPage() {
           contrary evidence, or conclusions that follow inexorably from assumed facts) damage both expert credibility
           and the client&apos;s case.
         </p>
+        {/* Replaced 23 Dec 2026: Practice Direction paragraph 10 reinforces that experts must state their opinion honestly, identify material that detracts from their conclusions, and not withhold information the tribunal should consider. Solicitors */}
         <p className="mt-4 text-[#474843] leading-relaxed">
-          Practice Direction paragraph 10 reinforces that experts must state their opinion honestly, identify material
-          that detracts from their conclusions, and not withhold information the tribunal should consider. Solicitors
+          Section 9 of the First-tier Tribunal Practice Direction requires experts to summarise the range of opinion where
+          there is one, give reasons for their own view, and confirm that they understand their duty to the tribunal. Solicitors
           instructing witnesses should avoid drafting or influencing report conclusions. The letter of instruction
           should ask questions, not suggest answers.
         </p>
@@ -155,30 +162,34 @@ export default function ExpertWitnessFrameworkPage() {
         <h2 id="practice-direction-2024" className="mt-10 scroll-mt-24 text-xl font-bold text-[#141a16]">
           Practice Direction 2024: Immigration Tribunal Expert Evidence
         </h2>
+        {/* Replaced 23 Dec 2026: admit it with reduced weight. The PD expresses preference for single joint experts where appropriate, reducing duplication and hearing time. */}
         <p className="mt-4 text-[#474843] leading-relaxed">
           The Immigration Tribunal Practice Direction on expert evidence (2024) sets mandatory requirements for expert
           reports in asylum and immigration appeals, including default 20-page limit, report structure, and
           independence standards. Tribunals may refuse expert evidence that does not comply with PD requirements or
-          admit it with reduced weight. The PD expresses preference for single joint experts where appropriate, reducing
-          duplication and hearing time.
+          admit it with reduced weight. The PD does not deal with single joint experts, which are a matter for
+          directions in the individual case.
         </p>
+        {/* Replaced 23 Dec 2026: Exchange deadlines under the PD are strict. Late expert evidence requires tribunal permission and risks refusal. Solicitors should instruct witnesses as early as possible, particularly given increased FTT/UT */}
         <p className="mt-4 text-[#474843] leading-relaxed">
-          Exchange deadlines under the PD are strict. Late expert evidence requires tribunal permission and risks
-          refusal. Solicitors should instruct witnesses as early as possible, particularly given increased FTT/UT
+          Deadlines for expert evidence are set by the tribunal&apos;s directions, and the PD says the tribunal will not
+          overlook breaches. Late evidence risks refusal. Solicitors should instruct witnesses as early as possible, particularly given increased FTT/UT
           asylum volumes and backlog in 2025–2026.
         </p>
 
         <h2 id="adam-pipe-2025" className="mt-10 scroll-mt-24 text-xl font-bold text-[#141a16]">
           Adam Pipe October 2025 Guidance
         </h2>
+        {/* Replaced 23 Dec 2026: The Adam Pipe expert report guide (October 2025) provides additional tribunal expectations on report structure, identifying assumptions and limitations, distinguishing expert opinion from assumed facts, and ensuring reports address the specific issues in the appeal. Experts must clearly state what facts they have */}
         <p className="mt-4 text-[#474843] leading-relaxed">
-          The Adam Pipe expert report guide (October 2025) provides additional tribunal expectations on report
-          structure, identifying assumptions and limitations, distinguishing expert opinion from assumed facts, and
-          ensuring reports address the specific issues in the appeal. Experts must clearly state what facts they have
+          Expert Reports in the Immigration Tribunal is a practical guide by barrister Adam Pipe of No.8 Chambers, for
+          experts and those instructing them. It sets out section 9 of the Practice Direction alongside the leading cases
+          on expert duties. It is not issued by the tribunal. Experts must clearly state what facts they have
           assumed and what evidence they have independently verified.
         </p>
+        {/* Replaced 23 Dec 2026: Source dating is emphasised throughout: tribunals expect dated primary sources, particularly where expert */}
         <p className="mt-4 text-[#474843] leading-relaxed">
-          Source dating is emphasised throughout: tribunals expect dated primary sources, particularly where expert
+          Sources should be dated. Tribunals expect dated primary sources, particularly where expert
           evidence challenges Home Office CPIN analysis. AI-generated country research without genuine field expertise
           and dated sources is increasingly scrutinised and may be rejected or given reduced weight.
         </p>
